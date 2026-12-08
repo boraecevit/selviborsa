@@ -1048,14 +1048,23 @@ section[id] { scroll-margin-top: calc(var(--clocks-h) + var(--header-h) + var(--
 }
 
 @media (max-width: 760px) {
-  :root { --clocks-h: 22px; }
+  :root { --clocks-h: 48px; }
   .world-clocks {
-    gap: 10px;
-    padding: 0 16px;
+    height: auto;
+    min-height: var(--clocks-h);
+    flex-wrap: wrap;
+    align-content: center;
+    row-gap: 3px;
+    padding: 5px 16px;
     font-size: 0.62rem;
-    overflow: hidden;
+    overflow: visible;
   }
-  .clock-side { gap: 8px; }
+  .clock-side {
+    flex: 1 1 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .clock-side:last-child { justify-content: flex-end; gap: 12px; }
   .fine { padding-right: 0; }
   .footer { padding-bottom: 88px; }
   .nav-links, .header-right .session, .header-right .btn-small { display: none; }
