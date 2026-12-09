@@ -203,7 +203,6 @@ function bindPlans() {
       openJoin(button.dataset.plan);
     });
   }
-  document.getElementById("meetingBtn").addEventListener("click", openMeeting);
 }
 
 function bindNav() {
