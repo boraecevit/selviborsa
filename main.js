@@ -1,10 +1,10 @@
 // Selvi Borsa — düzenlenecek yerler
 // CONTACT_EMAIL: üyelik taleplerinin gideceği adres
-// WHATSAPP_NUMBER: 0507 071 25 10. Değiştirmek için sadece bu numarayı güncelle (baştaki 0 yok, ülke kodu var).
+// WHATSAPP_NUMBER: 0546 195 80 42. Değiştirmek için sadece bu numarayı güncelle (baştaki 0 yok, ülke kodu var).
 // PLANS: ad, aylık ücret (₺) ve maddeler. Yıllık ücret = aylık × 10 (2 ay hediye)
 
 const CONTACT_EMAIL = "info@selviborsa.com";
-const WHATSAPP_NUMBER = "905070712510";
+const WHATSAPP_NUMBER = "905461958042";
 const WHATSAPP_MESSAGE = "Merhaba, Selvi Borsa aboneliği için görüşmek istiyorum.";
 const YEAR_MONTHS_BILLED = 10;
 
